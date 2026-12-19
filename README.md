@@ -7,23 +7,6 @@ Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
 
 Este projeto tem como objetivo implementar e documentar um laboratório controlado de segurança da informação, utilizando Kali Linux, Medusa, Metasploitable 2 e DVWA.
 
-O laboratório simula cenários de ataques de autenticação para compreender como funcionam ataques de força bruta, password spraying e tentativas automatizadas de autenticação em aplicações web.
-
-Além da exploração controlada das vulnerabilidades, o projeto apresenta mecanismos de identificação, validação e mitigação desses ataques.
-
-**Objetivos principais:**
-
-- Configurar máquinas virtuais em uma rede isolada.
-- Identificar serviços vulneráveis utilizando Nmap.
-- Simular ataques de força bruta contra FTP.
-- Automatizar tentativas de autenticação no DVWA.
-- Simular password spraying em SMB.
-- Realizar enumeração de usuários.
-- Analisar os resultados dos testes.
-- Documentar medidas preventivas.
-
-> Aviso: todos os endereços IP, usuários, senhas e resultados apresentados neste documento são fictícios e destinados exclusivamente a um laboratório autorizado. Os resultados são exemplos simulados, não evidências de execução real.
-
 ---
 
 ## 2. Arquitetura do laboratório
@@ -36,7 +19,7 @@ O ambiente proposto utiliza as seguintes máquinas virtuais:
 | Metasploitable 2 | Alvo FTP e SMB | 192.168.56.20 |
 | DVWA | Aplicação web vulnerável | 192.168.56.30 |
 
-A terceira máquina é opcional, mas recomendada para manter o ambiente web separado do Metasploitable 2.
+
 
 ### Configuração de rede
 
@@ -50,7 +33,7 @@ VirtualBox:
 6. Selecionar a mesma rede para todas as máquinas.
 7. Confirmar que as máquinas conseguem se comunicar.
 
-A rede deverá permanecer isolada, sem encaminhamento de portas para a internet.
+
 
 ### Verificação de conectividade
 
